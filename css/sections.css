@@ -1,0 +1,1555 @@
+/* ==========================================================================
+   Ferrari F80 · Dual-Polarity Flagship Sections & Aero Workbench
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. #hero · 100svh Full-Bleed Night Reveal (Short-Laptop Safe)
+   -------------------------------------------------------------------------- */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 500px;
+  max-height: 1080px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  padding: 0 var(--gutter) clamp(34px, 7.2svh, 88px);
+  overflow: hidden;
+  background: #05070C;
+  color: #FFFFFF;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.hero__veil {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(5, 7, 12, 0.55) 0%, rgba(5, 7, 12, 0.05) 32%, rgba(5, 7, 12, 0.25) 60%, rgba(7, 8, 12, 0.96) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero__lockup {
+  position: relative;
+  z-index: 2;
+  max-width: 1040px;
+}
+
+.hero__kicker {
+  font-family: var(--font-mono);
+  font-size: clamp(10px, 1.4svh, 12px);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: clamp(6px, 1.2svh, 12px);
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(3.2rem, min(10.5vw, 15svh), 9.6rem);
+  line-height: 0.92;
+  letter-spacing: 0.14em;
+  text-indent: 0.14em;
+  color: #FFFFFF;
+  text-shadow: 0 12px 42px rgba(0, 0, 0, 0.65);
+}
+
+.hero__sub {
+  margin-top: clamp(8px, 1.6svh, 16px);
+  font-size: clamp(0.88rem, min(1.25vw, 2.1svh), 1.12rem);
+  letter-spacing: 0.2em;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.hero__strip {
+  margin-top: clamp(12px, 2.2svh, 24px);
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 40px);
+  padding: clamp(8px, 1.3svh, 12px) clamp(16px, 2.6vw, 28px);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(7, 8, 12, 0.44);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.hero__metric {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 1.5svh, 12.5px);
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.72);
+}
+.hero__metric b {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.05rem, 2.4svh, 1.45rem);
+  color: #FFFFFF;
+}
+.hero__metric em {
+  color: var(--rosso-hot);
+  font-size: 0.85em;
+  margin-left: 2px;
+}
+
+.hero__cue {
+  display: block;
+  margin: clamp(12px, 2.2svh, 24px) auto 0;
+  width: 1.5px;
+  height: clamp(22px, 3.8svh, 34px);
+  background: rgba(255, 255, 255, 0.24);
+  position: relative;
+  overflow: hidden;
+}
+.hero__cue::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--rosso);
+  transform: translateY(-100%);
+  animation: cueDrop 2s var(--ease-sharp) infinite;
+}
+
+@keyframes cueDrop {
+  0% { transform: translateY(-100%); }
+  60% { transform: translateY(0%); }
+  100% { transform: translateY(100%); }
+}
+
+/* --------------------------------------------------------------------------
+   2. #manifesto · Dark Legacy Chronicle & Core Triad
+   -------------------------------------------------------------------------- */
+.manifesto {
+  padding-block: clamp(78px, 12vh, 148px);
+}
+
+.manifesto__statement {
+  max-width: 980px;
+  font-family: var(--font-display);
+  font-size: clamp(1.42rem, 2.9vw, 2.6rem);
+  line-height: 1.46;
+  color: rgba(244, 245, 247, 0.24);
+}
+
+.manifesto__line {
+  display: block;
+  transition: color 0.65s ease;
+}
+.manifesto__line.is-lit {
+  color: #FFFFFF;
+}
+
+.manifesto__triad {
+  margin-top: clamp(48px, 7.5vh, 88px);
+  padding-top: clamp(32px, 5vh, 52px);
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.triad-item b {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.4rem, 4.8vw, 4.2rem);
+  line-height: 1;
+  color: #FFFFFF;
+}
+
+.triad-item b em {
+  font-size: 0.36em;
+  color: var(--rosso);
+  margin-left: 6px;
+}
+
+.triad-item span {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--ink-dim);
+}
+
+/* 40-Year Supercar Lineage Strip (1984 -> 2024) */
+.lineage-strip {
+  margin-top: clamp(56px, 8vh, 96px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+}
+
+.lineage-item {
+  text-align: left;
+  padding: 24px 20px 24px 0;
+  border-right: 1px solid var(--line);
+  opacity: 0.54;
+  transition: opacity 0.25s ease, border-color 0.25s ease;
+}
+.lineage-item:not(:first-child) {
+  padding-left: 20px;
+}
+.lineage-item:last-child {
+  border-right: none;
+}
+.lineage-item:hover,
+.lineage-item.is-active {
+  opacity: 1;
+}
+
+.lineage-item__year {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--rosso);
+}
+
+.lineage-item h3 {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.85rem);
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.lineage-item__tag {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+}
+
+.lineage-item p:last-child {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-dim);
+}
+
+/* --------------------------------------------------------------------------
+   Reusable Full-Bleed Stages (Clean Visual Top + Unobstructed Caption Below)
+   -------------------------------------------------------------------------- */
+.studio-stage {
+  position: relative;
+  width: 100%;
+  background: var(--bg-gallery);
+  color: var(--ink-dark);
+}
+
+.studio-stage--light {
+  background: var(--bg-gallery);
+  color: var(--ink-dark);
+}
+
+.studio-stage--dark {
+  background: var(--bg-navy);
+  color: var(--ink-light);
+}
+
+.studio-media-frame {
+  position: relative;
+  width: 100%;
+  height: clamp(360px, 64svh, 700px);
+  overflow: hidden;
+  background: var(--bg-gallery);
+}
+
+.studio-stage__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(1.015);
+}
+
+.studio-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.65s ease;
+}
+
+.studio-layer.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.studio-layer video,
+.studio-layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(1.015);
+}
+
+.studio-stage__veil--light {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(180deg,
+    rgba(236, 236, 236, 0) 76%,
+    rgba(236, 236, 236, 0.96) 100%);
+}
+
+.studio-stage__veil--dark {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(180deg,
+    rgba(8, 14, 27, 0) 76%,
+    rgba(8, 14, 27, 0.96) 100%);
+}
+
+.studio-stage__content {
+  position: relative;
+  z-index: 3;
+  width: min(var(--wrap-max), calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
+  padding-block: clamp(36px, 5vh, 64px) clamp(40px, 5.5vh, 68px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px 40px;
+  border-bottom: 1px solid var(--line-light);
+}
+
+.studio-stage__copy {
+  max-width: 660px;
+}
+
+/* Precision Tabs (Explicit Affordance: Hairline Border + Active Rosso Bar) */
+.tab-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab-btn {
+  padding: 9px 16px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--ink-dim);
+  background: transparent;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.tab-btn.is-active {
+  background: var(--rosso);
+  border-color: var(--rosso);
+  color: #FFFFFF;
+}
+
+/* --------------------------------------------------------------------------
+   3. #design · Maranello Gallery Architecture & Architectural Focus
+   -------------------------------------------------------------------------- */
+.design-section {
+  padding-bottom: clamp(88px, 12vh, 156px);
+}
+
+.design-plates {
+  margin-top: clamp(64px, 9vh, 108px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 56px);
+}
+
+.design-plate__frame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #1C1D21;
+}
+
+.design-plate__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-cinema);
+}
+
+.design-plate:hover .design-plate__frame img {
+  transform: scale(1.03);
+}
+
+.design-plate__meta {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+}
+
+.design-plate__meta span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--rosso);
+}
+
+.design-plate__meta h3 {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.design-plate__meta p {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--ink-dim);
+}
+
+.design-quote-band {
+  margin-top: clamp(64px, 9vh, 112px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(40px, 5.5vw, 88px);
+  align-items: center;
+}
+
+.design-quote-band__img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--bg-gallery);
+  filter: brightness(1.018);
+  -webkit-mask-image: radial-gradient(ellipse 92% 88% at 50% 50%, #000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 88% at 50% 50%, #000 72%, transparent 100%);
+}
+
+/* --------------------------------------------------------------------------
+   4. #aerolab · Interactive Wind-Tunnel & Hybrid Telemetry Workbench
+   -------------------------------------------------------------------------- */
+.aerolab-section {
+  padding-bottom: clamp(88px, 12vh, 156px);
+}
+
+.aero-workbench {
+  padding-block: clamp(74px, 9svh, 104px) clamp(56px, 8svh, 96px);
+  background: var(--bg-gallery);
+}
+
+.workbench-head {
+  max-width: 1040px;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px 24px;
+  margin-bottom: clamp(10px, 1.6svh, 16px);
+}
+
+.workbench-head h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+  color: var(--ink-dark);
+}
+
+.workbench-telemetry-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-dark-dim);
+}
+.workbench-telemetry-pills b {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--ink-dark);
+  margin-left: 6px;
+}
+.workbench-telemetry-pills b[data-regime="AIR BRAKE"] {
+  color: var(--rosso);
+}
+
+/* Seamless borderless real-photo wind-tunnel stage + transparent CFD overlay */
+.aero-canvas-box {
+  width: min(1040px, 100%);
+  height: clamp(248px, 43svh, 430px);
+  margin-inline: auto;
+  position: relative;
+  background: transparent;
+  overflow: hidden;
+}
+
+.wb-car-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  filter: brightness(1.022);
+  -webkit-mask-image: radial-gradient(ellipse 84% 78% at 50% 50%, #000 58%, transparent 94%);
+  mask-image: radial-gradient(ellipse 84% 78% at 50% 50%, #000 58%, transparent 94%);
+  transform: translate3d(0, var(--wb-drop, 0px), 0) scale(1.32) rotate(var(--wb-pitch, 0deg));
+  transition: transform 0.14s ease-out;
+  pointer-events: none;
+  user-select: none;
+}
+
+.aero-canvas-box canvas {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* Crisp HTML Telemetry Strip beneath Real Ferrari Photo */
+.wb-telemetry-strip {
+  margin: clamp(8px, 1.2svh, 14px) auto 0;
+  width: min(1040px, 100%);
+  padding: 10px 14px;
+  border-top: 1px solid rgba(17, 18, 21, 0.14);
+  border-bottom: 1px solid rgba(17, 18, 21, 0.12);
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.4fr) repeat(3, minmax(76px, 0.52fr));
+  gap: 10px 18px;
+  align-items: center;
+}
+
+.wb-bar-cell__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--ink-dark-muted);
+}
+.wb-bar-cell__top b {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13.5px;
+  color: var(--ink-dark);
+  white-space: nowrap;
+}
+.wb-bar-track {
+  margin-top: 5px;
+  height: 4px;
+  width: 100%;
+  background: rgba(17, 18, 21, 0.12);
+  overflow: hidden;
+}
+.wb-bar-fill {
+  display: block;
+  height: 100%;
+  width: 0%;
+  transition: width 0.08s linear;
+}
+.wb-bar-fill--v6 {
+  background: var(--rosso);
+}
+.wb-bar-fill--ev {
+  background: var(--hv-orange);
+}
+.wb-bar-fill--ev.is-regen {
+  background: #009E86;
+}
+
+.wb-stat-cell {
+  text-align: right;
+  padding-left: 12px;
+  border-left: 1px solid rgba(17, 18, 21, 0.12);
+}
+.wb-stat-cell span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--ink-dark-muted);
+}
+.wb-stat-cell b {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.15;
+  color: var(--ink-dark);
+}
+.wb-stat-cell b.is-alert {
+  color: var(--rosso);
+}
+
+/* Control Dock (High-Affordance Gallery Console) */
+.aero-dock {
+  margin: clamp(14px, 2.2svh, 22px) auto 0;
+  width: min(1040px, 100%);
+  padding: 10px 14px;
+  background: #FFFFFF;
+  border: 1px solid rgba(17, 18, 21, 0.18);
+  border-radius: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+
+.dock-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.dock-btn {
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 2px;
+  border: 1px solid rgba(17, 18, 21, 0.24);
+  background: #FAFAFA;
+  color: #111215;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.dock-btn:hover {
+  border-color: #111215;
+  background: #EFEFEF;
+}
+
+.dock-btn.is-active {
+  background: #111215;
+  border-color: #111215;
+  color: #FFFFFF;
+}
+
+.dock-btn--mode.is-active {
+  background: var(--rosso);
+  border-color: var(--rosso);
+  color: #FFFFFF;
+}
+
+.dock-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--rosso);
+}
+.dock-btn--mode.is-active .dock-dot {
+  background: #FFFFFF;
+}
+
+.dock-btn--brake {
+  border-color: rgba(225, 6, 0, 0.55);
+  color: var(--rosso);
+  background: rgba(225, 6, 0, 0.05);
+}
+.dock-btn--brake:hover {
+  background: rgba(225, 6, 0, 0.12);
+  border-color: var(--rosso);
+}
+.dock-btn--brake.is-pressed,
+.dock-btn--brake:active {
+  background: var(--rosso);
+  color: #FFFFFF;
+}
+
+.dock-slider-wrap {
+  margin: clamp(10px, 1.8svh, 16px) auto 0;
+  width: min(820px, 100%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.slider-bound {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--ink-dark-muted);
+  white-space: nowrap;
+}
+
+.range-track {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--rosso) 0%,
+    var(--rosso) var(--pct, 0%),
+    rgba(17, 18, 21, 0.18) var(--pct, 0%),
+    rgba(17, 18, 21, 0.18) 100%
+  );
+  outline: none;
+  cursor: pointer;
+}
+
+.range-track::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background: #111215;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 1px var(--rosso);
+  cursor: ew-resize;
+  transition: transform 0.18s ease;
+}
+
+.range-track:hover::-webkit-slider-thumb {
+  transform: scale(1.14);
+}
+
+.range-track::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background: #111215;
+  border: 2px solid #FFFFFF;
+  cursor: ew-resize;
+}
+
+.dock-hint {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--ink-dark-muted);
+}
+
+/* Seamless Light-Studio Aero Focus Switcher (Zero Card Borders) */
+.aero-studio-band {
+  margin-top: clamp(72px, 10vh, 128px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: clamp(36px, 5vw, 76px);
+  align-items: center;
+}
+
+.aero-studio-stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-gallery);
+  overflow: hidden;
+  cursor: zoom-in;
+  -webkit-mask-image: radial-gradient(ellipse 94% 90% at 50% 50%, #000 76%, transparent 100%);
+  mask-image: radial-gradient(ellipse 94% 90% at 50% 50%, #000 76%, transparent 100%);
+}
+
+.aero-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.aero-layer.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.aero-studio-stage img,
+.aero-studio-stage video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(1.018);
+}
+
+.aero-studio-info h3 {
+  margin-top: 22px;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.3vw, 1.95rem);
+  font-weight: 500;
+  color: var(--ink-dark);
+}
+
+.aero-studio-info p {
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.84;
+  color: var(--ink-dark-dim);
+}
+
+.aero-metrics-bar {
+  margin-top: clamp(56px, 8vh, 96px);
+  padding-top: 38px;
+  border-top: 1px solid var(--line-light);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.metric-cell b {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.75rem, 3vw, 2.55rem);
+  line-height: 1.05;
+  color: var(--ink);
+}
+.metric-cell b em {
+  font-size: 0.48em;
+  color: var(--rosso);
+  margin-left: 4px;
+}
+.metric-cell span {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+/* --------------------------------------------------------------------------
+   5. #cockpit · "1+" Asymmetric Cockpit & Tactile Gallery
+   -------------------------------------------------------------------------- */
+.cockpit-section {
+  padding-bottom: clamp(88px, 12vh, 156px);
+  border-top: 1px solid var(--line-light);
+}
+
+.cockpit-triptych {
+  margin-top: clamp(56px, 8vh, 96px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 44px);
+}
+
+.cockpit-pane__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #1C1D21;
+}
+
+.cockpit-pane__media video,
+.cockpit-pane__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cockpit-pane__body {
+  padding-top: 18px;
+  border-top: 1px solid var(--line-light);
+  margin-top: 16px;
+}
+
+.cockpit-pane__body span {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  color: var(--rosso);
+}
+
+.cockpit-pane__body h3 {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--ink-dark);
+}
+
+.cockpit-pane__body p {
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--ink-dark-dim);
+}
+
+/* --------------------------------------------------------------------------
+   6. #powertrain · F163CF 120° V6 e-Turbo & 860V Architecture (Dark Carbon)
+   -------------------------------------------------------------------------- */
+.powertrain-section {
+  padding-block: clamp(96px, 13vh, 168px);
+}
+
+.pt-showcase {
+  margin-top: clamp(52px, 7.5vh, 88px);
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(36px, 5.5vw, 76px);
+  align-items: center;
+}
+
+/* Studio Aluminum Stage seamlessly matching f80-engine & brakes-brm.mp4 (#C7C7C9) */
+.pt-aluminum-stage {
+  background: radial-gradient(circle at 50% 45%, #D2D2D4 0%, #B8B8BA 100%);
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  max-height: 580px;
+  width: 100%;
+}
+
+.pt-aluminum-stage video,
+.pt-aluminum-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pt-pillars {
+  display: grid;
+  gap: 24px;
+}
+
+.pt-pillar {
+  padding: 26px 0;
+  border-top: 1px solid var(--line-dark);
+}
+.pt-pillar:last-child {
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.pt-pillar__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.pt-pillar__head span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--rosso);
+}
+.pt-pillar__head b {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+.pt-pillar h3 {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+.pt-pillar p {
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--ink-light-dim);
+}
+
+.pt-cutaway-band {
+  margin-top: clamp(72px, 10vh, 120px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: clamp(36px, 5.5vw, 80px);
+  align-items: center;
+}
+
+.pt-cutaway-plate {
+  background: var(--bg-dark);
+  padding: 16px 0;
+}
+
+.pt-cutaway-plate img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 78%, transparent 100%);
+  mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 78%, transparent 100%);
+}
+
+.pt-flatlay-band {
+  margin-top: clamp(72px, 10vh, 120px);
+  background: linear-gradient(180deg, #B8B7B9 0%, #C6C5C7 100%);
+  color: #111215;
+  padding: clamp(36px, 5vw, 68px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.pt-flatlay-band img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.pt-flatlay-copy h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 500;
+  color: #111215;
+}
+.pt-flatlay-copy p {
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: rgba(17, 18, 21, 0.78);
+}
+
+.spec-mini-list {
+  margin-top: 16px;
+  border-top: 1px solid rgba(17, 18, 21, 0.16);
+}
+.spec-mini-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(17, 18, 21, 0.12);
+  font-size: 13.5px;
+  list-style: none;
+}
+.spec-mini-list span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  opacity: 0.65;
+}
+
+/* --------------------------------------------------------------------------
+   7. #dynamics · Carbon Monocoque, 48V Active Suspension & SSC 9.0 (Navy)
+   -------------------------------------------------------------------------- */
+.dynamics-section {
+  padding-block: clamp(96px, 13vh, 168px);
+}
+
+.chassis-blueprint {
+  margin-top: clamp(52px, 7.5vh, 88px);
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(36px, 5.5vw, 80px);
+  align-items: center;
+}
+
+/* Portrait transparent carbon monocoque cutaway (514x1361) fits tall frame seamlessly */
+.chassis-blueprint__img {
+  max-height: 580px;
+  margin-inline: auto;
+  width: auto;
+  object-fit: contain;
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse 92% 94% at 50% 50%, #000 76%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 94% at 50% 50%, #000 76%, transparent 100%);
+}
+
+.dynamics-videos {
+  margin-top: clamp(72px, 10vh, 120px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 52px);
+}
+
+.dyn-pane__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #0B1528;
+}
+
+.dyn-pane__media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dyn-pane__body {
+  padding-top: 20px;
+  border-top: 1px solid var(--line-dark);
+  margin-top: 18px;
+}
+
+.dyn-pane__body span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--rosso);
+}
+
+.dyn-pane__body h3 {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.dyn-pane__body p {
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--ink-light-dim);
+}
+
+/* eManettino 3-Mode Philosophy Row */
+.modes-row {
+  margin-top: clamp(64px, 9vh, 108px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.mode-btn {
+  text-align: left;
+  padding: 34px 28px 34px 0;
+  border-right: 1px solid var(--line-dark);
+  opacity: 0.56;
+  transition: opacity 0.25s ease;
+  cursor: pointer;
+}
+.mode-btn:not(:first-child) {
+  padding-left: 28px;
+}
+.mode-btn:last-child {
+  border-right: none;
+}
+.mode-btn:hover,
+.mode-btn.is-active {
+  opacity: 1;
+}
+.mode-btn__tag {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  color: var(--rosso);
+}
+.mode-btn h3 {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.08em;
+  color: #FFFFFF;
+}
+.mode-btn p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.68;
+  color: var(--ink-light-dim);
+}
+
+/* --------------------------------------------------------------------------
+   8. #specs · Red/White X-Ray Schematic & Filterable Specification Ledger
+   -------------------------------------------------------------------------- */
+.specs-section {
+  padding-block: clamp(96px, 13vh, 168px);
+}
+
+.xray-plate {
+  margin-top: clamp(40px, 6vh, 68px);
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--bg-gallery);
+  -webkit-mask-image: radial-gradient(ellipse 94% 90% at 50% 50%, #000 78%, transparent 100%);
+  mask-image: radial-gradient(ellipse 94% 90% at 50% 50%, #000 78%, transparent 100%);
+}
+
+.xray-plate video,
+.xray-plate img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(1.015);
+}
+
+.accel-strip {
+  margin-top: clamp(48px, 7vh, 80px);
+  padding-block: 40px;
+  border-top: 1px solid var(--line-light);
+  border-bottom: 1px solid var(--line-light);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+  text-align: center;
+}
+
+.accel-stat b {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.9rem, 3.4vw, 3rem);
+  color: var(--ink-dark);
+}
+.accel-stat b em {
+  font-size: 0.44em;
+  color: var(--rosso);
+  margin-left: 3px;
+}
+.accel-stat span {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--ink-dark-muted);
+}
+
+.ledger-bar {
+  margin-top: clamp(56px, 8vh, 96px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line-light);
+}
+
+.ledger-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(40px, 5vw, 72px);
+}
+
+.ledger-item {
+  display: grid;
+  grid-template-columns: 152px 1fr;
+  gap: 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line-light);
+  align-items: baseline;
+}
+.ledger-item[hidden] {
+  display: none;
+}
+.ledger-item span {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--ink-dark-muted);
+}
+.ledger-item b {
+  font-weight: 400;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink-dark);
+}
+
+/* --------------------------------------------------------------------------
+   9. #epilogue · Front Visor Night Finale & Portal Integration
+   -------------------------------------------------------------------------- */
+.epilogue-section {
+  position: relative;
+  width: 100%;
+  min-height: clamp(500px, 84svh, 880px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background: #05070C;
+  color: #FFFFFF;
+}
+
+.epilogue-section__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.48;
+}
+
+.epilogue-section__veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(5, 7, 12, 0.25) 0%, #07080C 82%);
+  pointer-events: none;
+}
+
+.epilogue-section__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  padding: clamp(56px, 8vh, 96px) var(--gutter);
+}
+
+.epilogue-actions {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.official-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 26px;
+  background: var(--rosso);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.official-btn:hover {
+  background: var(--rosso-hot);
+}
+
+.official-btn--outline {
+  background: rgba(7, 8, 12, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.36);
+}
+.official-btn--outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #FFFFFF;
+}
+
+/* Integrated Portal Bar */
+.portal-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: fit-content;
+  max-width: calc(100% - 40px);
+  margin: 44px auto 0;
+  padding: 13px 28px;
+  border: 1px solid rgba(225, 6, 0, 0.65);
+  border-radius: 2px;
+  background: rgba(7, 8, 12, 0.72);
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+.portal-bar:hover {
+  transform: translateY(-2px);
+  border-color: var(--rosso-hot);
+  background: rgba(225, 6, 0, 0.14);
+}
+.portal-bar__badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 2px;
+  display: grid;
+  place-items: center;
+  background: var(--rosso);
+  color: #FFFFFF;
+  font-weight: 700;
+}
+.portal-bar__name {
+  color: #FFFFFF;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.portal-bar__sep {
+  width: 1px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* Footer */
+.site-footer {
+  padding: 48px 0 56px;
+  background: #07080C;
+  color: var(--ink-light);
+  border-top: 1px solid var(--line-dark);
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  color: var(--ink-light-dim);
+}
+.footer-links a:hover {
+  color: #FFFFFF;
+}
+
+.footer-bottom {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 12.5px;
+  color: var(--ink-light-muted);
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(7, 8, 12, 0.96);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(20px, 4vw, 48px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+.lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.lightbox__close {
+  position: absolute;
+  top: 22px;
+  right: 24px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+.lightbox img {
+  max-width: min(1240px, 92vw);
+  max-height: 76vh;
+  object-fit: contain;
+  background: #ECECEC;
+}
+.lightbox__cap {
+  margin-top: 16px;
+  max-width: 680px;
+  text-align: center;
+}
+.lightbox__cap h4 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+.lightbox__cap p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 980px) {
+  .lineage-strip,
+  .design-plates,
+  .design-quote-band,
+  .aero-studio-band,
+  .cockpit-triptych,
+  .pt-showcase,
+  .pt-cutaway-band,
+  .pt-flatlay-band,
+  .chassis-blueprint,
+  .dynamics-videos,
+  .modes-row,
+  .ledger-grid {
+    grid-template-columns: 1fr;
+  }
+  .lineage-item,
+  .mode-btn {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+    padding-left: 0 !important;
+  }
+  .lineage-item:last-child,
+  .mode-btn:last-child {
+    border-bottom: none;
+  }
+  .aero-metrics-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .accel-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .aero-canvas-box {
+    width: 100%;
+    height: clamp(200px, 34svh, 280px);
+  }
+  .wb-telemetry-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .wb-bar-cell {
+    grid-column: 1 / -1;
+  }
+  .wb-stat-cell {
+    text-align: left;
+    padding-left: 0;
+    border-left: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .manifesto__triad {
+    grid-template-columns: 1fr;
+  }
+  .hero__strip {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 18px;
+  }
+  .ledger-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .portal-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

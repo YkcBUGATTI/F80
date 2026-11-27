@@ -1,6 +1,3 @@
-﻿feedback/
-*.zip
-.DS_Store
 
 # --- hypercar 统一忽略规则(由 tools/add_gitignore.py 维护)---
 # 过程产物与原始素材:不参与线上渲染,不应进仓库

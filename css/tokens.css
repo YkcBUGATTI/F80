@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Ferrari F80 · Official Dual-Polarity Design Tokens
+   Obsidian Carbon (#090A0D) & Maranello Wind-Tunnel Alabaster (#ECECEC)
+   Rosso Supercar (#E10600) · Ferrari Sans Typography
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Ferrari Sans';
+  src: url('../fonts/Ferrari-SansRegular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ferrari Sans';
+  src: url('../fonts/Ferrari-SansMedium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('../fonts/NotoSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('../fonts/NotoSans-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Dark Polarity Surfaces (Night Reveal, Carbon Tub, Dynamics) */
+  --bg-dark: #07080C;
+  --bg-navy: #080E1B;
+  --bg-carbon: #0E1015;
+  --ink-light: #F4F5F7;
+  --ink-light-dim: rgba(244, 245, 247, 0.72);
+  --ink-light-muted: rgba(244, 245, 247, 0.48);
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --line-dark-strong: rgba(255, 255, 255, 0.34);
+
+  /* Light Polarity Surfaces (Maranello Wind-Tunnel Studio & Technical Gallery) */
+  --bg-gallery: #ECECEC;
+  --bg-gallery-soft: #F3F3F2;
+  --bg-studio-gray: #C7C7C9;
+  --ink-dark: #111215;
+  --ink-dark-dim: rgba(17, 18, 21, 0.72);
+  --ink-dark-muted: rgba(17, 18, 21, 0.50);
+  --line-light: rgba(17, 18, 21, 0.14);
+  --line-light-strong: rgba(17, 18, 21, 0.34);
+
+  /* Active Polarity Defaults (Dark) */
+  --bg: var(--bg-dark);
+  --ink: var(--ink-light);
+  --ink-dim: var(--ink-light-dim);
+  --ink-muted: var(--ink-light-muted);
+  --line: var(--line-dark);
+  --line-strong: var(--line-dark-strong);
+
+  /* Scuderia & Technical Accents */
+  --rosso: #E10600;
+  --rosso-hot: #FF2E24;
+  --rosso-soft: rgba(225, 6, 0, 0.12);
+  --modena: #F5C400;
+  --hv-orange: #E86F1A;
+
+  /* Typography */
+  --font-display: 'Ferrari Sans', 'Noto Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Noto Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+
+  /* Layout Rhythm */
+  --wrap-max: 1340px;
+  --gutter: clamp(20px, 5vw, 76px);
+  --header-h: 64px;
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sharp: cubic-bezier(0.16, 1, 0.3, 1);
+}
